@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1054 238" width="1054" height="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1054" height="238" fill="#ffffff"/>
+<g transform="translate(22.0 39.0)">
+<rect x="0" y="0" width="118.0" height="116" rx="6" fill="#f6f8fb" stroke="#d8dde5" stroke-width="1"/>
+<g transform="translate(31 16)"><path d="M 0 0 h 40 l 16 16 v 52 h -56 z" fill="#ffffff" stroke="#aab3c0" stroke-width="1.4" stroke-linejoin="round"/><path d="M 40 0 v 16 h 16" fill="none" stroke="#aab3c0" stroke-width="1.4" stroke-linejoin="round"/><g stroke="#8e99a8" stroke-width="2.2" fill="none"><path d="M 9 26 h 38 v 32 h -38 z"/><path d="M 31 26 v 32"/><path d="M 31 44 h 16"/></g><path d="M 9 40 h 8" stroke="#ffffff" stroke-width="3"/></g>
+<text x="59" y="99" font-size="11.5" font-weight="600" text-anchor="middle" fill="#111418">floor plan</text>
+<text x="59" y="112" font-size="10" text-anchor="middle" fill="#5b6472">PDF · photo · scan</text>
+</g>
+<line x1="146.0" y1="97.0" x2="153.0" y2="97.0" stroke="#d8dde5" stroke-width="1.6"/><path d="M 158.0 97.0 l -6 -3.6 v 7.2 z" fill="#d8dde5"/>
+<g transform="translate(164.0 22.0)">
+<rect x="0" y="0" width="158.0" height="150.0" rx="6" fill="#ffffff" stroke="#d8dde5" stroke-width="1"/>
+<circle cx="19" cy="24" r="9.5" fill="#3d6bb3"/>
+<text x="19" y="27.8" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="35" y="28.5" font-size="13.5" font-weight="600" fill="#111418">Transcribe</text>
+<text x="15" y="55" font-size="10" fill="#5b6472">Tile the image and read</text>
+<text x="15" y="69" font-size="10" fill="#5b6472">every printed dimension</text>
+<text x="15" y="83" font-size="10" fill="#5b6472">into a written inventory.</text>
+<line x1="15" y1="116" x2="143" y2="116" stroke="#d8dde5" stroke-width="1"/>
+<text x="15" y="133" font-size="9.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#3d6bb3">tile_image.py</text>
+</g>
+<line x1="328.0" y1="97.0" x2="335.0" y2="97.0" stroke="#d8dde5" stroke-width="1.6"/><path d="M 340.0 97.0 l -6 -3.6 v 7.2 z" fill="#d8dde5"/>
+<g transform="translate(346.0 22.0)">
+<rect x="0" y="0" width="158.0" height="150.0" rx="6" fill="#ffffff" stroke="#d8dde5" stroke-width="1"/>
+<circle cx="19" cy="24" r="9.5" fill="#3d6bb3"/>
+<text x="19" y="27.8" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="35" y="28.5" font-size="13.5" font-weight="600" fill="#111418">Calibrate</text>
+<text x="15" y="55" font-size="10" fill="#5b6472">Set pixels-per-inch from</text>
+<text x="15" y="69" font-size="10" fill="#5b6472">the longest dimension,</text>
+<text x="15" y="83" font-size="10" fill="#5b6472">then reconcile the math.</text>
+</g>
+<line x1="510.0" y1="97.0" x2="517.0" y2="97.0" stroke="#d8dde5" stroke-width="1.6"/><path d="M 522.0 97.0 l -6 -3.6 v 7.2 z" fill="#d8dde5"/>
+<g transform="translate(528.0 22.0)">
+<rect x="0" y="0" width="158.0" height="150.0" rx="6" fill="#ffffff" stroke="#d8dde5" stroke-width="1"/>
+<circle cx="19" cy="24" r="9.5" fill="#3d6bb3"/>
+<text x="19" y="27.8" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="35" y="28.5" font-size="13.5" font-weight="600" fill="#111418">Model</text>
+<text x="15" y="55" font-size="10" fill="#5b6472">Author the JSON geometry:</text>
+<text x="15" y="69" font-size="10" fill="#5b6472">walls, rooms, openings,</text>
+<text x="15" y="83" font-size="10" fill="#5b6472">fixtures, dimensions.</text>
+<line x1="15" y1="116" x2="143" y2="116" stroke="#d8dde5" stroke-width="1"/>
+<text x="15" y="133" font-size="9.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#3d6bb3">schema.md</text>
+</g>
+<line x1="692.0" y1="97.0" x2="699.0" y2="97.0" stroke="#d8dde5" stroke-width="1.6"/><path d="M 704.0 97.0 l -6 -3.6 v 7.2 z" fill="#d8dde5"/>
+<g transform="translate(710.0 22.0)">
+<rect x="0" y="0" width="158.0" height="150.0" rx="6" fill="#ffffff" stroke="#d8dde5" stroke-width="1"/>
+<circle cx="19" cy="24" r="9.5" fill="#3d6bb3"/>
+<text x="19" y="27.8" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="35" y="28.5" font-size="13.5" font-weight="600" fill="#111418">Render &amp; check</text>
+<text x="15" y="55" font-size="10" fill="#5b6472">Draw the SVG, fix every</text>
+<text x="15" y="69" font-size="10" fill="#5b6472">warning, compare with the</text>
+<text x="15" y="83" font-size="10" fill="#5b6472">original, repeat.</text>
+<line x1="15" y1="116" x2="143" y2="116" stroke="#d8dde5" stroke-width="1"/>
+<text x="15" y="133" font-size="9.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#3d6bb3">render_floorplan.py</text>
+</g>
+<line x1="874.0" y1="97.0" x2="881.0" y2="97.0" stroke="#d8dde5" stroke-width="1.6"/><path d="M 886.0 97.0 l -6 -3.6 v 7.2 z" fill="#d8dde5"/>
+<g transform="translate(892.0 39.0)">
+<rect x="0" y="0" width="140.0" height="116" rx="6" fill="#f6f8fb" stroke="#d8dde5" stroke-width="1"/>
+<rect x="14" y="14" width="112" height="40" rx="5" fill="#ffffff" stroke="#d8dde5" stroke-width="1"/>
+<text x="70" y="32" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" fill="#111418">plan.svg</text>
+<text x="70" y="46" font-size="9.8" text-anchor="middle" fill="#5b6472">to scale, layered</text>
+<rect x="14" y="62" width="112" height="40" rx="5" fill="#ffffff" stroke="#d8dde5" stroke-width="1"/>
+<text x="70" y="80" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" fill="#111418">plan.json</text>
+<text x="70" y="94" font-size="9.8" text-anchor="middle" fill="#5b6472">editable model</text>
+</g>
+<path d="M 789.0 172.0 V 192.0 H 607.0 V 178.0" fill="none" stroke="#3d6bb3" stroke-width="1.3" stroke-dasharray="4 3.2"/>
+<path d="M 607.0 172.0 l -3.6 6 h 7.2 z" fill="#3d6bb3"/>
+<text x="698.0" y="207.0" font-size="10" text-anchor="middle" fill="#3d6bb3">every warning is a model bug</text>
+</svg>

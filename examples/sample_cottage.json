@@ -1,0 +1,34 @@
+{
+  "title": "Sample Cottage - First Floor",
+  "units": "in",
+  "walls": [
+    {"from": [0, 0], "to": [288, 0], "thickness": 6},
+    {"from": [288, 0], "to": [288, 240], "thickness": 6},
+    {"from": [288, 240], "to": [0, 240], "thickness": 6},
+    {"from": [0, 240], "to": [0, 0], "thickness": 6},
+    {"from": [180, 0], "to": [180, 240], "thickness": 4.5},
+    {"from": [180, 140], "to": [288, 140], "thickness": 4.5}
+  ],
+  "rooms": [
+    {"name": "Living Room", "polygon": [[0,0],[180,0],[180,240],[0,240]]},
+    {"name": "Bedroom", "polygon": [[180,0],[288,0],[288,140],[180,140]]},
+    {"name": "Bath", "polygon": [[180,140],[288,140],[288,240],[180,240]]}
+  ],
+  "openings": [
+    {"type": "door", "center": [60, 240], "width": 36, "hinge": "start", "swing": "right"},
+    {"type": "window", "center": [90, 0], "width": 48},
+    {"type": "window", "center": [288, 70], "width": 36},
+    {"type": "door", "center": [180, 60], "width": 32, "hinge": "start", "swing": "right"},
+    {"type": "door", "center": [230, 140], "width": 28, "hinge": "end", "swing": "right"}
+  ],
+  "fixtures": [
+    {"type": "tub", "rect": [256, 150, 30, 60], "label": "Tub"},
+    {"type": "sink", "ellipse": [200, 158, 9, 7]},
+    {"type": "stairs", "rect": [8, 8, 40, 110], "label": "UP"}
+  ],
+  "dimensions": [
+    {"from": [0, 240], "to": [288, 240], "offset": 28, "text": "24'-0\""},
+    {"from": [288, 0], "to": [288, 240], "offset": -28, "text": "20'-0\""},
+    {"from": [0, 0], "to": [180, 0], "offset": -28, "text": "15'-0\""}
+  ]
+}
