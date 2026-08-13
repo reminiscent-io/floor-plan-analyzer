@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# scratch output from working on a plan
+tiles/
+preview.png
